@@ -1,0 +1,1335 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
+<title>Aadhya Neuro & Multispecialty Center | Expert Care · Gwarko, Lalitpur</title>
+<meta name="description" content="Aadhya Neuro and Multispecialty Center – Neurologist, Cardiologist, Endocrinologist, Gynecologist, Dentistry & diagnostic tests in Gwarko, Lalitpur, Nepal.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Figtree:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<script type="text/javascript"
+        src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js">
+</script>
+<script type="text/javascript">
+   (function(){
+      emailjs.init({
+        publicKey: "DuUvZjtAXfUEwLA19",
+      });
+   })();
+</script>
+<style>
+/* ─── ROOT VARS ─── */
+:root {
+  --white:#ffffff;
+  --cream:#faf9f7;
+  --cream-2:#f4f1eb;
+  --sky-50:#f0f9ff;
+  --sky-100:#e0f2fe;
+  --sky-200:#bae6fd;
+  --sky-400:#38bdf8;
+  --sky-500:#0ea5e9;
+  --sky-600:#0284c7;
+  --sky-700:#0369a1;
+  --teal-400:#2dd4bf;
+  --teal-500:#14b8a6;
+  --teal-600:#0d9488;
+  --slate-50:#f8fafc;
+  --slate-100:#f1f5f9;
+  --slate-200:#e2e8f0;
+  --slate-300:#cbd5e1;
+  --slate-400:#94a3b8;
+  --slate-500:#64748b;
+  --slate-600:#475569;
+  --slate-700:#334155;
+  --slate-800:#1e293b;
+  --slate-900:#0f172a;
+  --gold:#b8973a;
+  --gold-light:#f0e4b8;
+  --emerald:#10b981;
+  --red:#dc2626;
+  --font-display:'Cormorant Garamond',Georgia,serif;
+  --font-body:'Figtree',sans-serif;
+  --radius-xs:6px;
+  --radius-sm:10px;
+  --radius-md:16px;
+  --radius-lg:22px;
+  --radius-xl:32px;
+  --radius-full:9999px;
+  --shadow-xs:0 1px 3px rgba(0,0,0,.06);
+  --shadow-sm:0 4px 16px rgba(0,0,0,.07);
+  --shadow-md:0 8px 32px rgba(0,0,0,.09);
+  --shadow-lg:0 16px 56px rgba(0,0,0,.12);
+  --shadow-xl:0 28px 80px rgba(0,0,0,.16);
+  --shadow-blue:0 12px 40px rgba(14,165,233,.22);
+  --transition:all .3s cubic-bezier(.4,0,.2,1);
+  --transition-slow:all .55s cubic-bezier(.4,0,.2,1);
+  --nav-h:68px;
+}
+
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;font-size:16px;-webkit-text-size-adjust:100%}
+body{font-family:var(--font-body);color:var(--slate-800);background:var(--white);overflow-x:hidden;line-height:1.7;-webkit-font-smoothing:antialiased}
+img{max-width:100%;height:auto;display:block}
+a{text-decoration:none;color:inherit}
+ul{list-style:none}
+button{cursor:pointer;font-family:var(--font-body);border:none;background:none}
+input,select,textarea{font-family:var(--font-body)}
+
+::-webkit-scrollbar{width:5px}
+::-webkit-scrollbar-track{background:var(--slate-100)}
+::-webkit-scrollbar-thumb{background:var(--sky-400);border-radius:3px}
+
+.container{max-width:1160px;margin:0 auto;padding:0 20px}
+.section{padding:96px 0}
+.section-sm{padding:56px 0}
+.grid-2{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+
+.display-xl{font-family:var(--font-display);font-size:clamp(2.6rem,4.5vw,3.8rem);font-weight:600;line-height:1.1;letter-spacing:-.01em}
+.display-lg{font-family:var(--font-display);font-size:clamp(2rem,3.2vw,3rem);font-weight:600;line-height:1.18;letter-spacing:-.01em}
+.display-md{font-family:var(--font-display);font-size:clamp(1.4rem,2.2vw,1.9rem);font-weight:600;line-height:1.3}
+.text-gradient{background:linear-gradient(135deg,var(--sky-600),var(--teal-500));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+.label-pill{display:inline-flex;align-items:center;gap:7px;font-size:.73rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--sky-700);background:var(--sky-50);border:1px solid var(--sky-200);padding:5px 14px;border-radius:var(--radius-full);margin-bottom:18px}
+.label-pill::before{content:'';width:5px;height:5px;background:var(--sky-500);border-radius:50%;flex-shrink:0}
+.body-lg{font-size:1.05rem;line-height:1.8;color:var(--slate-600)}
+.body-md{font-size:.95rem;line-height:1.78;color:var(--slate-600)}
+.body-sm{font-size:.85rem;line-height:1.7;color:var(--slate-500)}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:13px 26px;border-radius:var(--radius-full);font-size:.92rem;font-weight:600;transition:var(--transition);border:2px solid transparent;white-space:nowrap;cursor:pointer}
+.btn-primary{background:linear-gradient(135deg,var(--sky-500),var(--teal-500));color:#fff;box-shadow:var(--shadow-blue)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 16px 48px rgba(14,165,233,.35)}
+.btn-outline{background:transparent;color:var(--slate-700);border-color:var(--slate-300)}
+.btn-outline:hover{border-color:var(--sky-400);color:var(--sky-600);background:var(--sky-50)}
+.btn-white{background:#fff;color:var(--sky-700);box-shadow:0 4px 20px rgba(0,0,0,.12)}
+.btn-white:hover{transform:translateY(-2px);box-shadow:0 10px 32px rgba(0,0,0,.18)}
+.btn-lg{padding:16px 34px;font-size:1rem}
+.btn-sm{padding:9px 18px;font-size:.82rem}
+.btn-block{width:100%;display:flex}
+
+/* ─── NAV ─── */
+.nav{position:fixed;top:0;left:0;right:0;z-index:1000;transition:var(--transition);background:rgba(255,255,255,.92);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);border-bottom:1px solid rgba(226,232,240,.5)}
+.nav.scrolled{box-shadow:0 4px 24px rgba(0,0,0,.08)}
+.nav-inner{max-width:1160px;margin:0 auto;padding:0 20px;height:var(--nav-h);display:flex;align-items:center;justify-content:space-between;gap:16px}
+
+.nav-logo{display:flex;align-items:center;gap:10px;flex-shrink:0}
+.logo-mark{width:38px;height:38px;border-radius:10px;background:linear-gradient(135deg,var(--sky-500),var(--teal-500));display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.logo-mark svg{width:20px;height:20px}
+.logo-text{font-family:var(--font-display);font-size:1.28rem;font-weight:700;color:var(--slate-900);letter-spacing:-.01em;line-height:1}
+.logo-text span{color:var(--sky-600)}
+.logo-sub{font-size:.6rem;font-weight:500;letter-spacing:.12em;text-transform:uppercase;color:var(--slate-400);margin-top:1px}
+
+.nav-links{display:flex;align-items:center;gap:2px}
+.nav-link{padding:7px 12px;border-radius:8px;font-size:.87rem;font-weight:500;color:var(--slate-600);transition:var(--transition)}
+.nav-link:hover{color:var(--sky-600);background:var(--sky-50)}
+.nav-right{display:flex;align-items:center;gap:10px}
+.nav-phone{display:flex;align-items:center;gap:6px;font-size:.83rem;font-weight:600;color:var(--slate-700);padding:7px 12px;border-radius:8px;transition:var(--transition)}
+.nav-phone:hover{color:var(--sky-600);background:var(--sky-50)}
+
+.hamburger{display:none;flex-direction:column;gap:5px;padding:8px;cursor:pointer;border-radius:8px;transition:var(--transition)}
+.hamburger:hover{background:var(--sky-50)}
+.hamburger span{display:block;width:22px;height:2px;background:var(--slate-700);border-radius:2px;transition:var(--transition)}
+.hamburger.open span:nth-child(1){transform:rotate(45deg) translate(5px,5px)}
+.hamburger.open span:nth-child(2){opacity:0}
+.hamburger.open span:nth-child(3){transform:rotate(-45deg) translate(5px,-5px)}
+
+.mobile-menu{display:none;position:fixed;top:var(--nav-h);left:0;right:0;background:white;border-bottom:1px solid var(--slate-200);padding:12px 20px 20px;z-index:999;box-shadow:0 20px 60px rgba(0,0,0,.1)}
+.mobile-menu.open{display:block}
+.mobile-menu .nav-link{display:block;padding:11px 14px;font-size:.96rem;border-radius:10px}
+.mobile-menu .btn{width:100%;margin-top:10px}
+
+/* ─── HERO ─── */
+.hero{min-height:100svh;position:relative;overflow:hidden;display:flex;align-items:center;background:linear-gradient(135deg,#e0f2fe 0%,#f0fdfa 50%,#eff6ff 100%)}
+.hero-bg-img{position:absolute;inset:0;z-index:0}
+.hero-bg-img img{width:100%;height:100%;object-fit:cover;object-position:center top;opacity:.18}
+.hero-overlay{position:absolute;inset:0;z-index:1;background:linear-gradient(135deg,rgba(224,242,254,.92) 0%,rgba(240,253,250,.88) 55%,rgba(239,246,255,.85) 100%)}
+.hero-inner{position:relative;z-index:2;width:100%;max-width:1160px;margin:0 auto;padding:calc(var(--nav-h) + 40px) 20px 60px;display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.hero-badge{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.9);border:1px solid var(--sky-200);border-radius:var(--radius-full);padding:7px 16px;margin-bottom:24px;font-size:.78rem;font-weight:600;color:var(--sky-700);box-shadow:0 4px 16px rgba(14,165,233,.12);backdrop-filter:blur(10px)}
+.badge-dot{width:7px;height:7px;background:#22c55e;border-radius:50%;animation:pulse 2s infinite}
+@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.6;transform:scale(1.35)}}
+.hero-title{margin-bottom:20px;color:var(--slate-900)}
+.hero-title em{font-style:italic;color:var(--sky-600)}
+.hero-desc{margin-bottom:36px;max-width:460px}
+.hero-actions{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:44px}
+.hero-stats{display:flex;gap:0;background:rgba(255,255,255,.75);border:1px solid rgba(255,255,255,.9);border-radius:var(--radius-lg);padding:16px 0;backdrop-filter:blur(12px);box-shadow:var(--shadow-sm);flex-wrap:wrap}
+.hero-stat{flex:1;min-width:80px;text-align:center;padding:4px 16px;border-right:1px solid var(--slate-200)}
+.hero-stat:last-child{border-right:none}
+.stat-num{font-family:var(--font-display);font-size:1.6rem;font-weight:700;color:var(--slate-900);line-height:1}
+.stat-label{font-size:.72rem;color:var(--slate-500);margin-top:3px;font-weight:500}
+
+.hero-visual{position:relative}
+.hero-img-main{border-radius:var(--radius-xl);overflow:hidden;aspect-ratio:4/5;box-shadow:var(--shadow-xl);position:relative}
+.hero-img-main img{width:100%;height:100%;object-fit:cover;object-position:center top}
+.hero-float{position:absolute;background:rgba(255,255,255,.95);border-radius:var(--radius-md);box-shadow:0 12px 40px rgba(0,0,0,.13);backdrop-filter:blur(12px);border:1px solid rgba(255,255,255,.9)}
+.hf-rating{top:22px;right:-18px;padding:12px 18px;animation:floatY 4s ease-in-out infinite}
+.hf-appt{bottom:80px;left:-22px;padding:12px 18px;animation:floatY 4s ease-in-out infinite;animation-delay:2s}
+@keyframes floatY{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+.hf-icon{font-size:1.3rem;margin-bottom:3px}
+.hf-label{font-size:.67rem;color:var(--slate-500);font-weight:500}
+.hf-val{font-size:.95rem;font-weight:700;color:var(--slate-900)}
+.hf-stars{color:#f59e0b;font-size:.72rem}
+
+/* ─── TRUST BAR ─── */
+.trust-bar{background:var(--slate-900);padding:18px 0}
+.trust-bar-inner{display:flex;align-items:center;justify-content:center;gap:0;flex-wrap:wrap}
+.trust-item{display:flex;align-items:center;gap:8px;padding:6px 28px;border-right:1px solid rgba(255,255,255,.1);color:rgba(255,255,255,.8);font-size:.82rem;font-weight:500}
+.trust-item:last-child{border-right:none}
+.trust-icon{font-size:1.1rem;flex-shrink:0}
+
+/* ─── ABOUT ─── */
+.about{background:var(--white)}
+.about-img-wrap{position:relative;border-radius:var(--radius-xl);overflow:hidden;box-shadow:var(--shadow-xl)}
+.about-img-wrap img{width:100%;height:100%;object-fit:cover;display:block;aspect-ratio:4/5}
+.about-badge{position:absolute;bottom:24px;right:24px;background:rgba(255,255,255,.97);border-radius:var(--radius-md);padding:18px 22px;box-shadow:0 8px 32px rgba(0,0,0,.12);text-align:center}
+.about-badge-num{font-family:var(--font-display);font-size:2rem;font-weight:700;color:var(--sky-600);line-height:1}
+.about-badge-label{font-size:.75rem;color:var(--slate-500);margin-top:3px}
+.feature-list{margin-top:28px;display:flex;flex-direction:column;gap:16px}
+.feature-item{display:flex;align-items:flex-start;gap:14px}
+.fi-icon{width:42px;height:42px;flex-shrink:0;background:var(--sky-50);border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:1.1rem;border:1px solid var(--sky-100)}
+.fi-text h4{font-size:.92rem;font-weight:600;color:var(--slate-800);margin-bottom:2px}
+.fi-text p{font-size:.83rem;color:var(--slate-500);line-height:1.6}
+
+/* ─── SERVICES ─── */
+.services{background:var(--cream)}
+.services-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:52px}
+.svc-card{background:#fff;border-radius:var(--radius-lg);overflow:hidden;border:1px solid var(--slate-100);box-shadow:var(--shadow-sm);transition:var(--transition);cursor:pointer}
+.svc-card:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg);border-color:var(--sky-200)}
+.svc-img{width:100%;aspect-ratio:16/9;overflow:hidden;position:relative}
+.svc-img img{width:100%;height:100%;object-fit:cover;transition:transform .55s ease}
+.svc-card:hover .svc-img img{transform:scale(1.07)}
+.svc-body{padding:22px 22px 24px}
+.svc-icon{font-size:1.6rem;margin-bottom:10px}
+.svc-name{font-size:.97rem;font-weight:700;color:var(--slate-900);margin-bottom:6px}
+.svc-desc{font-size:.83rem;color:var(--slate-500);line-height:1.65;margin-bottom:12px}
+.svc-price{font-size:.85rem;font-weight:600;color:var(--sky-600)}
+.svc-link{display:inline-flex;align-items:center;gap:5px;font-size:.8rem;font-weight:600;color:var(--sky-600);margin-top:8px;transition:var(--transition)}
+.svc-link:hover{gap:9px}
+
+/* ─── TECHNOLOGY ─── */
+.tech{background:var(--slate-900);position:relative;overflow:hidden}
+.tech::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse 70% 70% at 80% 50%,rgba(14,165,233,.12) 0%,transparent 70%),radial-gradient(ellipse 40% 50% at 10% 80%,rgba(20,184,166,.08) 0%,transparent 60%)}
+.tech-inner{position:relative;z-index:1}
+.tech-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.tech-text .label-pill{color:var(--sky-400);background:rgba(14,165,233,.1);border-color:rgba(14,165,233,.2)}
+.tech-text h2{color:#fff;margin-bottom:20px}
+.tech-text p{color:rgba(255,255,255,.65);margin-bottom:32px}
+.tech-list{display:flex;flex-direction:column;gap:14px}
+.tech-item{display:flex;align-items:center;gap:14px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.08);border-radius:var(--radius-md);padding:14px 18px;transition:var(--transition)}
+.tech-item:hover{background:rgba(255,255,255,.1);border-color:rgba(14,165,233,.3)}
+.tech-icon{font-size:1.5rem;flex-shrink:0}
+.tech-item-text h4{font-size:.9rem;font-weight:600;color:#fff;margin-bottom:2px}
+.tech-item-text p{font-size:.8rem;color:rgba(255,255,255,.5);line-height:1.5}
+.tech-img-side{position:relative;border-radius:var(--radius-xl);overflow:hidden;box-shadow:0 24px 72px rgba(0,0,0,.4)}
+.tech-img-side img{width:100%;height:100%;object-fit:cover;display:block;aspect-ratio:3/4}
+
+/* ─── TEAM ─── */
+.team{background:var(--white)}
+.team-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;margin-top:52px}
+.doctor-card{border-radius:var(--radius-lg);overflow:hidden;border:1px solid var(--slate-100);transition:var(--transition);background:#fff}
+.doctor-card:hover{transform:translateY(-7px);box-shadow:var(--shadow-xl);border-color:var(--sky-200)}
+.doc-img{width:100%;aspect-ratio:3/4;overflow:hidden;background:linear-gradient(135deg,#dbeafe,#ccfbf1)}
+.doc-img img{width:100%;height:100%;object-fit:cover;object-position:top center;transition:transform .55s ease}
+.doctor-card:hover .doc-img img{transform:scale(1.05)}
+.doc-info{padding:18px 18px 22px;border-top:1px solid var(--slate-100)}
+.doc-name{font-family:var(--font-display);font-size:1rem;font-weight:700;color:var(--slate-900)}
+.doc-title{font-size:.77rem;color:var(--sky-600);font-weight:600;margin-top:3px}
+.doc-qual{font-size:.73rem;color:var(--slate-400);margin-top:4px;line-height:1.4}
+.doc-tags{display:flex;flex-wrap:wrap;gap:5px;margin-top:10px}
+.tag{background:var(--sky-50);color:var(--sky-700);padding:3px 9px;border-radius:var(--radius-full);font-size:.68rem;font-weight:600;border:1px solid var(--sky-200)}
+
+/* ─── EXPERIENCE STRIP ─── */
+.experience{background:linear-gradient(135deg,var(--sky-600) 0%,var(--teal-600) 100%);padding:72px 0;position:relative;overflow:hidden}
+.experience::before{content:'';position:absolute;inset:0;background:url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.04'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E")}
+.exp-grid{display:grid;grid-template-columns:1fr 1.6fr;gap:64px;align-items:center;position:relative;z-index:1}
+.exp-img-wrap{border-radius:var(--radius-xl);overflow:hidden;box-shadow:0 24px 72px rgba(0,0,0,.25)}
+.exp-img-wrap img{width:100%;display:block;object-fit:cover;aspect-ratio:4/3}
+.exp-content h2{color:#fff;margin-bottom:20px}
+.exp-content p{color:rgba(255,255,255,.8);margin-bottom:36px;font-size:1rem;line-height:1.8}
+.exp-stats{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.exp-stat-box{background:rgba(255,255,255,.15);border:1px solid rgba(255,255,255,.2);border-radius:var(--radius-md);padding:20px 24px;backdrop-filter:blur(8px)}
+.exp-stat-num{font-family:var(--font-display);font-size:2.2rem;font-weight:700;color:#fff;line-height:1}
+.exp-stat-label{font-size:.78rem;color:rgba(255,255,255,.7);margin-top:4px;font-weight:500}
+
+/* ─── BOOKING ─── */
+.booking{background:var(--cream)}
+.booking-wrap{background:#fff;border-radius:var(--radius-xl);box-shadow:var(--shadow-xl);overflow:hidden}
+.booking-header{background:linear-gradient(135deg,var(--sky-600),var(--teal-600));padding:36px 44px;color:#fff}
+.booking-header h2{font-family:var(--font-display);font-size:1.75rem;font-weight:700;color:#fff;margin-bottom:6px}
+.booking-header p{color:rgba(255,255,255,.75);font-size:.9rem}
+.booking-tabs{display:flex;gap:0;background:rgba(255,255,255,.12);border-radius:10px;margin-top:22px;overflow:hidden}
+.btab{flex:1;padding:9px 12px;text-align:center;font-size:.76rem;font-weight:600;color:rgba(255,255,255,.55);transition:var(--transition);cursor:pointer;border:none;background:transparent;font-family:var(--font-body)}
+.btab.active{background:rgba(255,255,255,.22);color:#fff;border-radius:8px}
+.booking-body{padding:40px 44px}
+.bsection{display:none}
+.bsection.active{display:block}
+.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.form-group{display:flex;flex-direction:column;gap:5px}
+.form-group.full{grid-column:1/-1}
+.form-label{font-size:.82rem;font-weight:600;color:var(--slate-700)}
+.form-label span{color:#ef4444;margin-left:2px}
+.form-input,.form-select,.form-textarea{width:100%;padding:11px 14px;border:1.5px solid var(--slate-200);border-radius:var(--radius-sm);font-family:var(--font-body);font-size:.92rem;color:var(--slate-800);transition:var(--transition);background:var(--slate-50);outline:none}
+.form-input:focus,.form-select:focus,.form-textarea:focus{border-color:var(--sky-400);background:#fff;box-shadow:0 0 0 3px rgba(14,165,233,.1)}
+.form-textarea{resize:vertical;min-height:90px}
+.ssi-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:6px 0}
+.ssi{border:1.5px solid var(--slate-200);border-radius:var(--radius-sm);padding:13px 10px;text-align:center;cursor:pointer;transition:var(--transition);background:var(--slate-50)}
+.ssi:hover{border-color:var(--sky-300);background:var(--sky-50)}
+.ssi.selected{border-color:var(--sky-500);background:var(--sky-50);color:var(--sky-700)}
+.ssi input{display:none}
+.ssi-ic{font-size:1.5rem;margin-bottom:5px}
+.ssi-nm{font-size:.75rem;font-weight:600;color:var(--slate-700)}
+.date-grid{display:grid;grid-template-columns:repeat(7,1fr);gap:7px;margin:6px 0}
+.date-btn{border:1.5px solid var(--slate-200);border-radius:var(--radius-sm);padding:9px 3px;text-align:center;cursor:pointer;transition:var(--transition);background:var(--slate-50);font-size:.76rem;width:100%;font-family:var(--font-body)}
+.date-btn:hover{border-color:var(--sky-400);background:var(--sky-50)}
+.date-btn.selected{border-color:var(--sky-500);background:var(--sky-500);color:#fff}
+.date-btn.disabled{opacity:.35;cursor:not-allowed}
+.date-day{font-size:.63rem;color:var(--slate-400);margin-bottom:2px}
+.date-btn.selected .date-day{color:rgba(255,255,255,.7)}
+.date-num{font-weight:700;font-size:.9rem}
+.time-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:6px 0}
+.time-btn{border:1.5px solid var(--slate-200);border-radius:var(--radius-sm);padding:9px 6px;text-align:center;cursor:pointer;transition:var(--transition);background:var(--slate-50);font-size:.82rem;font-weight:600;color:var(--slate-700);width:100%;font-family:var(--font-body)}
+.time-btn:hover{border-color:var(--sky-400);background:var(--sky-50)}
+.time-btn.selected{border-color:var(--sky-500);background:var(--sky-500);color:#fff}
+.time-btn.unavailable{opacity:.3;cursor:not-allowed;background:var(--slate-100)}
+.booking-nav{display:flex;justify-content:space-between;align-items:center;margin-top:28px;gap:12px}
+.step-ind{font-size:.8rem;color:var(--slate-400);font-weight:500}
+.conf-box{background:linear-gradient(135deg,var(--sky-50),rgba(240,253,250,.8));border:1.5px solid var(--sky-200);border-radius:var(--radius-lg);padding:28px;text-align:center;margin-bottom:24px}
+.conf-icon{font-size:2.6rem;margin-bottom:10px}
+.conf-rows{background:var(--slate-50);border-radius:var(--radius-md);padding:20px;border:1px solid var(--slate-200);margin-bottom:20px}
+.conf-row{display:flex;justify-content:space-between;padding:9px 0;border-bottom:1px solid var(--slate-100)}
+.conf-row:last-child{border-bottom:none}
+.conf-k{font-size:.82rem;color:var(--slate-500)}
+.conf-v{font-size:.82rem;font-weight:600;color:var(--slate-800)}
+
+/* ─── TESTIMONIALS ─── */
+.testimonials{background:var(--white)}
+.testi-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:52px}
+.testi-card{background:var(--slate-50);border-radius:var(--radius-lg);padding:28px;border:1px solid var(--slate-100);transition:var(--transition);position:relative}
+.testi-card:hover{background:#fff;box-shadow:var(--shadow-lg);transform:translateY(-4px)}
+.testi-quote{font-family:var(--font-display);font-size:2.8rem;line-height:1;color:var(--sky-200);margin-bottom:10px}
+.testi-text{font-size:.9rem;line-height:1.8;color:var(--slate-600);margin-bottom:20px;font-style:italic}
+.testi-author{display:flex;align-items:center;gap:11px}
+.testi-avatar{width:42px;height:42px;border-radius:50%;overflow:hidden;flex-shrink:0;background:linear-gradient(135deg,#bfdbfe,#99f6e4);display:flex;align-items:center;justify-content:center;font-size:1.3rem}
+.testi-name{font-size:.87rem;font-weight:700;color:var(--slate-900)}
+.testi-role{font-size:.74rem;color:var(--slate-400)}
+.testi-stars{color:#f59e0b;font-size:.75rem;margin-bottom:2px}
+.verified{display:inline-flex;align-items:center;gap:5px;background:var(--sky-50);border:1px solid var(--sky-200);border-radius:var(--radius-full);padding:3px 10px;font-size:.7rem;font-weight:600;color:var(--sky-700);margin-bottom:10px}
+.rating-summary{text-align:center;margin-top:48px}
+.rating-strip{display:inline-flex;gap:0;align-items:center;background:var(--sky-50);border:1px solid var(--sky-200);border-radius:var(--radius-lg);padding:24px 0;flex-wrap:wrap;justify-content:center}
+.rs-item{flex:none;text-align:center;padding:8px 32px;border-right:1px solid var(--slate-200)}
+.rs-item:last-child{border-right:none}
+.rs-num{font-family:var(--font-display);font-size:2.6rem;font-weight:700;color:var(--slate-900);line-height:1}
+.rs-label{font-size:.75rem;color:var(--slate-500);margin-top:4px}
+
+/* ─── FAQ ─── */
+.faq{background:var(--cream)}
+.faq-list{max-width:780px;margin:52px auto 0;display:flex;flex-direction:column;gap:10px}
+.faq-item{background:#fff;border-radius:var(--radius-md);border:1px solid var(--slate-100);overflow:hidden;box-shadow:var(--shadow-xs);transition:var(--transition)}
+.faq-item.open{border-color:var(--sky-200)}
+.faq-q{width:100%;padding:18px 22px;display:flex;align-items:center;justify-content:space-between;gap:14px;background:none;font-family:var(--font-body);font-size:.92rem;font-weight:600;color:var(--slate-800);text-align:left;cursor:pointer;transition:var(--transition)}
+.faq-q:hover{color:var(--sky-600)}
+.faq-ic{font-size:1.1rem;color:var(--sky-500);transition:var(--transition);flex-shrink:0}
+.faq-item.open .faq-ic{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .4s ease;padding:0 22px}
+.faq-item.open .faq-a{max-height:300px;padding:0 22px 18px}
+.faq-a p{font-size:.87rem;color:var(--slate-500);line-height:1.8}
+
+/* ─── EMERGENCY ─── */
+.emergency{background:linear-gradient(135deg,#dc2626,#b91c1c);position:relative;overflow:hidden}
+.emergency::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse at top right,rgba(239,68,68,.4),transparent 60%)}
+.emer-inner{position:relative;z-index:1;text-align:center}
+.emer-inner h2{font-family:var(--font-display);font-size:clamp(1.8rem,3vw,2.4rem);font-weight:700;color:#fff;margin-bottom:14px}
+.emer-inner p{color:rgba(255,255,255,.82);font-size:1rem;margin-bottom:30px;max-width:560px;margin-left:auto;margin-right:auto}
+.emer-actions{display:flex;justify-content:center;gap:14px;flex-wrap:wrap}
+.btn-emer{background:#fff;color:#dc2626;padding:14px 30px;border-radius:var(--radius-full);font-weight:700;font-size:.97rem;display:inline-flex;align-items:center;gap:9px;transition:var(--transition);box-shadow:0 8px 28px rgba(0,0,0,.2)}
+.btn-emer:hover{transform:translateY(-2px);box-shadow:0 14px 40px rgba(0,0,0,.25)}
+.btn-emer-ghost{background:rgba(255,255,255,.15);color:#fff;border:2px solid rgba(255,255,255,.45)}
+.btn-emer-ghost:hover{background:rgba(255,255,255,.25)}
+
+/* ─── CONTACT ─── */
+.contact{background:var(--white)}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
+.map-wrap{border-radius:var(--radius-lg);overflow:hidden;aspect-ratio:16/11;position:relative;box-shadow:var(--shadow-lg)}
+.map-wrap iframe{width:100%;height:100%;border:none;display:block}
+.map-pin-overlay{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:10px;background:linear-gradient(to bottom,rgba(14,165,233,.08),rgba(14,165,233,.04))}
+.map-card{background:rgba(255,255,255,.96);border-radius:var(--radius-md);padding:14px 20px;box-shadow:0 8px 28px rgba(0,0,0,.12);text-align:center;backdrop-filter:blur(10px)}
+.map-card-name{font-weight:700;font-size:.9rem;color:var(--slate-900)}
+.map-card-addr{font-size:.76rem;color:var(--slate-500);margin-top:2px}
+.map-card-link{display:inline-flex;align-items:center;gap:5px;font-size:.76rem;font-weight:600;color:var(--sky-600);margin-top:6px}
+.contact-details{display:flex;flex-direction:column;gap:22px}
+.ci{display:flex;gap:14px;align-items:flex-start}
+.ci-icon{width:46px;height:46px;flex-shrink:0;background:var(--sky-50);border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:1.2rem;border:1px solid var(--sky-100)}
+.ci-text h4{font-size:.87rem;font-weight:700;color:var(--slate-800);margin-bottom:4px}
+.ci-text p,.ci-text a{font-size:.83rem;color:var(--slate-500);line-height:1.65}
+.ci-text a:hover{color:var(--sky-600)}
+.contact-form-wrap{background:var(--slate-50);border-radius:var(--radius-lg);padding:32px;border:1px solid var(--slate-100)}
+.contact-form-wrap h3{font-family:var(--font-display);font-size:1.35rem;font-weight:700;color:var(--slate-900);margin-bottom:22px}
+
+/* ─── FLOAT ACTIONS ─── */
+.floating-actions{position:fixed;bottom:24px;right:20px;z-index:800;display:flex;flex-direction:column;gap:10px}
+.fab{width:52px;height:52px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:1.3rem;cursor:pointer;transition:var(--transition);text-decoration:none;box-shadow:0 6px 20px rgba(0,0,0,.18)}
+.fab-wa{background:#25d366;color:#fff}
+.fab-wa:hover{transform:scale(1.12);box-shadow:0 10px 30px rgba(37,211,102,.4)}
+.fab-ph{background:var(--sky-500);color:#fff}
+.fab-ph:hover{transform:scale(1.12);box-shadow:0 10px 30px rgba(14,165,233,.4)}
+
+/* ─── FOOTER ─── */
+.footer{background:var(--slate-900);color:#fff;padding:64px 0 0}
+.footer-grid{display:grid;grid-template-columns:1.8fr 1fr 1fr 1.4fr;gap:44px;padding-bottom:44px}
+.footer-brand-wrap{display:flex;flex-direction:column;gap:14px}
+.footer-logo{display:flex;align-items:center;gap:10px}
+.footer-logo-mark{width:36px;height:36px;border-radius:9px;background:linear-gradient(135deg,var(--sky-500),var(--teal-500));display:flex;align-items:center;justify-content:center;font-size:1.2rem}
+.footer-logo-text{font-family:var(--font-display);font-size:1.2rem;font-weight:700}
+.footer-logo-text span{color:var(--sky-400)}
+.footer-desc{font-size:.84rem;color:var(--slate-400);line-height:1.75;max-width:270px}
+.footer-social{display:flex;gap:8px}
+.soc-btn{width:36px;height:36px;border-radius:9px;display:flex;align-items:center;justify-content:center;font-size:.9rem;transition:var(--transition);color:var(--slate-400);border:1px solid rgba(255,255,255,.1)}
+.soc-btn:hover{transform:translateY(-2px)}
+.soc-btn.fb:hover{background:#1877f2;color:#fff;border-color:#1877f2}
+.soc-btn.ig:hover{background:#e1306c;color:#fff;border-color:#e1306c}
+.soc-btn.yt:hover{background:#ff0000;color:#fff;border-color:#ff0000}
+.footer-h{font-size:.78rem;font-weight:700;color:#fff;letter-spacing:.07em;text-transform:uppercase;margin-bottom:18px}
+.footer-links{display:flex;flex-direction:column;gap:9px}
+.footer-link{font-size:.84rem;color:var(--slate-400);transition:var(--transition)}
+.footer-link:hover{color:var(--sky-400)}
+.hours-list{display:flex;flex-direction:column;gap:7px}
+.hr-row{display:flex;justify-content:space-between;font-size:.82rem}
+.hr-day{color:var(--slate-400)}
+.hr-time{color:var(--slate-300);font-weight:600}
+.hr-row.today .hr-day,.hr-row.today .hr-time{color:var(--sky-400)}
+.footer-emer{margin-top:18px;padding:12px;background:rgba(220,38,38,.1);border:1px solid rgba(220,38,38,.2);border-radius:8px}
+.footer-emer-label{font-size:.72rem;font-weight:700;color:#fca5a5;margin-bottom:3px}
+.footer-emer a{font-size:.85rem;color:#fff;font-weight:600}
+.footer-emer small{display:block;font-size:.68rem;color:var(--slate-500);margin-top:2px}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.07);padding:18px 0;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px}
+.footer-copy{font-size:.78rem;color:var(--slate-500)}
+.footer-legal{display:flex;gap:14px}
+.footer-legal a{font-size:.75rem;color:var(--slate-500);transition:var(--transition)}
+.footer-legal a:hover{color:var(--sky-400)}
+
+/* ─── ANIMATIONS ─── */
+.fade-up{opacity:0;transform:translateY(28px);transition:opacity .65s ease,transform .65s ease}
+.fade-up.visible{opacity:1;transform:translateY(0)}
+.delay-1{transition-delay:.1s}
+.delay-2{transition-delay:.2s}
+.delay-3{transition-delay:.3s}
+.delay-4{transition-delay:.4s}
+
+/* ─── MOBILE ─── */
+@media(max-width:1024px){
+  .team-grid{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media(max-width:860px){
+  :root{--nav-h:62px}
+  .hero-inner{grid-template-columns:1fr;padding-top:calc(var(--nav-h) + 28px);gap:32px}
+  .hero-visual{order:-1;max-width:420px;margin:0 auto;width:100%}
+  .hf-rating,.hf-appt{display:none}
+  .grid-2,.tech-grid,.exp-grid,.contact-grid{grid-template-columns:1fr}
+  .tech-img-side{max-height:320px}
+  .tech-img-side img{aspect-ratio:16/9}
+  .exp-img-wrap{max-height:280px}
+  .exp-img-wrap img{aspect-ratio:16/9}
+  .services-grid,.testi-grid{grid-template-columns:1fr 1fr}
+  .booking-body{padding:28px 22px}
+  .booking-header{padding:24px 22px}
+  .form-grid{grid-template-columns:1fr}
+  .section{padding:68px 0}
+  .hero-stats{gap:0}
+  .about-img-wrap img{aspect-ratio:4/3}
+}
+@media(max-width:600px){
+  .nav-links,.nav-phone{display:none}
+  .hamburger{display:flex}
+  .services-grid,.testi-grid{grid-template-columns:1fr}
+  .exp-stats{grid-template-columns:1fr 1fr}
+  .ssi-grid{grid-template-columns:repeat(2,1fr)}
+  .time-grid{grid-template-columns:repeat(3,1fr)}
+  .date-grid{grid-template-columns:repeat(4,1fr)}
+  .footer-grid{grid-template-columns:1fr}
+  .emer-actions{flex-direction:column;align-items:center}
+  .section{padding:52px 0}
+  .container{padding:0 16px}
+  .booking-tabs{display:none}
+  .hero-stats .hero-stat{border-right:none;border-bottom:1px solid var(--slate-200)}
+  .hero-stats .hero-stat:last-child{border-bottom:none}
+  .hero-stats{flex-direction:column;gap:0}
+  .trust-bar-inner{flex-direction:column;gap:0}
+  .trust-item{border-right:none;border-bottom:1px solid rgba(255,255,255,.08);width:100%;justify-content:center;padding:8px 16px}
+  .trust-item:last-child{border-bottom:none}
+  .rs-item{padding:8px 20px}
+  .rating-strip{flex-direction:column;border-radius:var(--radius-lg)}
+  .rs-item{border-right:none;border-bottom:1px solid var(--slate-200);width:100%}
+  .rs-item:last-child{border-bottom:none}
+  .footer-bottom{flex-direction:column;text-align:center}
+  .nav-right .btn-sm{padding:8px 14px;font-size:.8rem}
+}
+@media(max-width:380px){
+  .display-xl{font-size:2.2rem}
+  .btn-lg{padding:14px 24px;font-size:.92rem}
+  .hero-actions{flex-direction:column;align-items:stretch}
+  .hero-actions .btn{width:100%;justify-content:center}
+}
+</style>
+</head>
+<body>
+
+<!-- ─── NAV ─── -->
+<nav class="nav" id="navbar">
+  <div class="nav-inner">
+    <a href="#home" class="nav-logo">
+      <div class="logo-mark">
+        <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M12 3a5 5 0 0 0-3 9l1 1v2h4v-2l1-1a5 5 0 0 0-3-9z" fill="white"/>
+          <rect x="9" y="16" width="6" height="2" rx="1" fill="rgba(255,255,255,0.6)"/>
+          <path d="M8 8h2M14 8h2" stroke="rgba(255,255,255,0.5)" stroke-width="1.2" stroke-linecap="round"/>
+        </svg>
+      </div>
+      <div>
+        <div class="logo-text">Aadhya<span> Neuro</span></div>
+        <div class="logo-sub">Multispecialty Center · Lalitpur</div>
+      </div>
+    </a>
+    <nav class="nav-links" role="navigation">
+      <a href="#about" class="nav-link">About</a>
+      <a href="#services" class="nav-link">Specialties</a>
+      <a href="#team" class="nav-link">Doctors</a>
+      <a href="#testimonials" class="nav-link">Reviews</a>
+      <a href="#contact" class="nav-link">Contact</a>
+    </nav>
+    <div class="nav-right">
+      <a href="tel:+9779767304975" class="nav-phone">📞 +977 976-730-4975</a>
+      <a href="#booking" class="btn btn-primary btn-sm">Book Appointment</a>
+    </div>
+    <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#about" class="nav-link">About</a>
+  <a href="#services" class="nav-link">Specialties</a>
+  <a href="#team" class="nav-link">Our Doctors</a>
+  <a href="#testimonials" class="nav-link">Reviews</a>
+  <a href="#faq" class="nav-link">FAQ</a>
+  <a href="#contact" class="nav-link">Contact</a>
+  <a href="#booking" class="btn btn-primary">📅 Book Appointment</a>
+</div>
+
+<!-- ─── HERO ─── -->
+<section class="hero" id="home">
+  <div class="hero-bg-img" aria-hidden="true">
+    <img src="https://images.unsplash.com/photo-1559757148-5c350d0d3c56?w=1600&auto=format&fit=crop&q=80" alt="" loading="eager">
+  </div>
+  <div class="hero-overlay" aria-hidden="true"></div>
+  <div class="hero-inner">
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span class="badge-dot"></span>
+        Now accepting patients · Gwarko, Lalitpur
+      </div>
+      <h1 class="display-xl hero-title fade-up">
+        Expert Neurology &amp;<br>
+        <em>Multispecialty Care</em>
+      </h1>
+      <p class="body-lg hero-desc fade-up delay-1">
+        Aadhya Neuro &amp; Multispecialty Center brings together Nepal's leading specialists under one roof — neurologist, cardiologist, endocrinologist, gynecologist, dentist, and advanced diagnostic services.
+      </p>
+      <div class="hero-actions fade-up delay-2">
+        <a href="#booking" class="btn btn-primary btn-lg">📅 Book Appointment</a>
+        <a href="#services" class="btn btn-outline btn-lg">Our Specialties →</a>
+      </div>
+      <div class="hero-stats fade-up delay-3">
+        <div class="hero-stat">
+          <div class="stat-num">8+</div>
+          <div class="stat-label">Specialties</div>
+        </div>
+        <div class="hero-stat">
+          <div class="stat-num">5,000+</div>
+          <div class="stat-label">Patients Treated</div>
+        </div>
+        <div class="hero-stat">
+          <div class="stat-num">4.8⭐</div>
+          <div class="stat-label">Patient Rating</div>
+        </div>
+        <div class="hero-stat">
+          <div class="stat-num">10+</div>
+          <div class="stat-label">Consultants</div>
+        </div>
+      </div>
+    </div>
+    <div class="hero-visual fade-up delay-1">
+      <div class="hero-img-main">
+        <img src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?w=900&auto=format&fit=crop&q=85" alt="Aadhya Neuro and Multispecialty Center" loading="eager">
+      </div>
+      <div class="hero-float hf-rating">
+        <div class="hf-icon">🧠</div>
+        <div class="hf-label">Neurology Experts</div>
+        <div class="hf-val">Consultant Available</div>
+        <div class="hf-stars">★★★★★</div>
+      </div>
+      <div class="hero-float hf-appt">
+        <div class="hf-icon">📅</div>
+        <div class="hf-label">Next Available</div>
+        <div class="hf-val">Today, 10 AM</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─── TRUST BAR ─── -->
+<div class="trust-bar">
+  <div class="container">
+    <div class="trust-bar-inner">
+      <div class="trust-item"><span class="trust-icon">🧠</span> Consultant Neurologist</div>
+      <div class="trust-item"><span class="trust-icon">❤️</span> Cardiologist On-Site</div>
+      <div class="trust-item"><span class="trust-icon">🔬</span> Advanced Diagnostic Tests</div>
+      <div class="trust-item"><span class="trust-icon">📍</span> Gwarko, Lalitpur</div>
+      <div class="trust-item"><span class="trust-icon">📞</span> Helpline: +977 976-730-4975</div>
+    </div>
+  </div>
+</div>
+
+<!-- ─── ABOUT ─── -->
+<section class="about section" id="about">
+  <div class="container">
+    <div class="grid-2">
+      <div class="about-img-wrap fade-up">
+        <img src="https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?w=900&auto=format&fit=crop&q=85" alt="Aadhya Neuro Multispecialty Center clinic">
+        <div class="about-badge">
+          <div class="about-badge-num">8+</div>
+          <div class="about-badge-label">Medical Specialties</div>
+        </div>
+      </div>
+      <div class="fade-up delay-2">
+        <span class="label-pill">About Our Center</span>
+        <h2 class="display-lg" style="margin-bottom:18px;">Comprehensive Care, <span class="text-gradient">Under One Roof</span></h2>
+        <p class="body-lg" style="margin-bottom:18px;">Aadhya Neuro and Multispecialty Center was established with a clear mission: to provide world-class specialty medical care to the people of Lalitpur and beyond. Located in Gwarko, we combine expert consultants with advanced diagnostic technology.</p>
+        <p class="body-md" style="margin-bottom:28px;">From neurological evaluations to cardiac screening, endocrine management, women's health, and dental care — our integrated approach ensures every patient receives holistic, coordinated treatment.</p>
+        <div class="feature-list">
+          <div class="feature-item">
+            <div class="fi-icon">🧠</div>
+            <div class="fi-text"><h4>Neurology & Brain Health</h4><p>Expert neurologist available for seizures, migraines, neuropathy, stroke rehabilitation, and more.</p></div>
+          </div>
+          <div class="feature-item">
+            <div class="fi-icon">🔬</div>
+            <div class="fi-text"><h4>Advanced Diagnostics</h4><p>State-of-the-art laboratory and imaging services for accurate, timely diagnosis.</p></div>
+          </div>
+          <div class="feature-item">
+            <div class="fi-icon">❤️</div>
+            <div class="fi-text"><h4>Cardiology & Metabolic Care</h4><p>Cardiac evaluation, ECG, diabetes management, thyroid, and hormonal assessments.</p></div>
+          </div>
+          <div class="feature-item">
+            <div class="fi-icon">🤝</div>
+            <div class="fi-text"><h4>Integrated Specialist Team</h4><p>All specialists collaborate under one roof for seamless, coordinated patient care.</p></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─── SERVICES ─── -->
+<section class="services section" id="services">
+  <div class="container">
+    <div class="fade-up" style="text-align:center">
+      <span class="label-pill">Our Specialties</span>
+      <h2 class="display-lg" style="margin-bottom:14px;">Expert Care Across <span class="text-gradient">All Specialties</span></h2>
+      <p class="body-lg" style="max-width:580px;margin:0 auto;">From neurology to diagnostics — our team of consultants provides comprehensive care for every health need.</p>
+    </div>
+    <div class="services-grid">
+      <div class="svc-card fade-up delay-1">
+        <div class="svc-img">
+          <img src="https://images.unsplash.com/photo-1559757148-5c350d0d3c56?w=600&auto=format&fit=crop&q=80" alt="Neurology consultation" loading="lazy">
+        </div>
+        <div class="svc-body">
+          <div class="svc-icon">🧠</div>
+          <div class="svc-name">Neurology</div>
+          <div class="svc-desc">Diagnosis and treatment of epilepsy, migraines, neuropathy, Parkinson's, stroke, and other neurological conditions.</div>
+          <div class="svc-price">Consultation available</div>
+          <a href="#booking" class="svc-link">Book now →</a>
+        </div>
+      </div>
+      <div class="svc-card fade-up delay-2">
+        <div class="svc-img">
+          <img src="https://images.unsplash.com/photo-1628348068343-c6a848d2b6dd?w=600&auto=format&fit=crop&q=80" alt="Cardiology services" loading="lazy">
+        </div>
+        <div class="svc-body">
+          <div class="svc-icon">❤️</div>
+          <div class="svc-name">Cardiology</div>
+          <div class="svc-desc">Cardiac evaluation, ECG, echocardiography, hypertension management, and heart disease screening.</div>
+          <div class="svc-price">Consultation available</div>
+          <a href="#booking" class="svc-link">Book now →</a>
+        </div>
+      </div>
+      <div class="svc-card fade-up delay-3">
+        <div class="svc-img">
+          <img src="https://images.unsplash.com/photo-1579154204601-01588f351e67?w=600&auto=format&fit=crop&q=80" alt="Hepatology services" loading="lazy">
+        </div>
+        <div class="svc-body">
+          <div class="svc-icon">🫀</div>
+          <div class="svc-name">Hepatology</div>
+          <div class="svc-desc">Liver function testing, hepatitis diagnosis and management, fatty liver, and liver disease monitoring.</div>
+          <div class="svc-price">Consultation available</div>
+          <a href="#booking" class="svc-link">Book now →</a>
+        </div>
+      </div>
+      <div class="svc-card fade-up delay-1">
+        <div class="svc-img">
+          <img src="https://images.unsplash.com/photo-1631815588090-d4bfec5b1ccb?w=600&auto=format&fit=crop&q=80" alt="Endocrinology diabetes" loading="lazy">
+        </div>
+        <div class="svc-body">
+          <div class="svc-icon">🩸</div>
+          <div class="svc-name">Endocrinology & Diabetes</div>
+          <div class="svc-desc">Diabetes care, thyroid disorders, hormonal imbalances, and metabolic disease management.</div>
+          <div class="svc-price">Consultation available</div>
+          <a href="#booking" class="svc-link">Book now →</a>
+        </div>
+      </div>
+      <div class="svc-card fade-up delay-2">
+        <div class="svc-img">
+          <img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=600&auto=format&fit=crop&q=80" alt="Psychiatry mental health" loading="lazy">
+        </div>
+        <div class="svc-body">
+          <div class="svc-icon">🧩</div>
+          <div class="svc-name">Psychiatry</div>
+          <div class="svc-desc">Mental health assessment and treatment for depression, anxiety, bipolar disorder, and psychosis.</div>
+          <div class="svc-price">Consultation available</div>
+          <a href="#booking" class="svc-link">Book now →</a>
+        </div>
+      </div>
+      <div class="svc-card fade-up delay-3">
+        <div class="svc-img">
+          <img src="https://images.unsplash.com/photo-1666214280391-8ff5bd3c0bf0?w=600&auto=format&fit=crop&q=80" alt="Gynecology women's health" loading="lazy">
+        </div>
+        <div class="svc-body">
+          <div class="svc-icon">👩‍⚕️</div>
+          <div class="svc-name">Gynecology</div>
+          <div class="svc-desc">Comprehensive women's health including antenatal care, menstrual disorders, and reproductive health.</div>
+          <div class="svc-price">Consultation available</div>
+          <a href="#booking" class="svc-link">Book now →</a>
+        </div>
+      </div>
+      <div class="svc-card fade-up delay-1">
+        <div class="svc-img">
+          <img src="https://images.unsplash.com/photo-1588776814546-daab30f310ce?w=600&auto=format&fit=crop&q=80" alt="Dentistry" loading="lazy">
+        </div>
+        <div class="svc-body">
+          <div class="svc-icon">🦷</div>
+          <div class="svc-name">Dentistry</div>
+          <div class="svc-desc">General dental care, teeth cleaning, fillings, extractions, and cosmetic dental treatments.</div>
+          <div class="svc-price">Consultation available</div>
+          <a href="#booking" class="svc-link">Book now →</a>
+        </div>
+      </div>
+      <div class="svc-card fade-up delay-2">
+        <div class="svc-img">
+          <img src="https://images.unsplash.com/photo-1582719471384-894fbb16e074?w=600&auto=format&fit=crop&q=80" alt="Laboratory diagnostic tests" loading="lazy">
+        </div>
+        <div class="svc-body">
+          <div class="svc-icon">🔬</div>
+          <div class="svc-name">Diagnostic Tests</div>
+          <div class="svc-desc">Full range of lab tests including blood work, urine analysis, imaging, ECG, EEG, and more.</div>
+          <div class="svc-price">Lab tests available</div>
+          <a href="#booking" class="svc-link">Book now →</a>
+        </div>
+      </div>
+      <div class="svc-card fade-up delay-3">
+        <div class="svc-img">
+          <img src="https://images.unsplash.com/photo-1571772996211-2f02c9727629?w=600&auto=format&fit=crop&q=80" alt="Physiotherapy rehabilitation" loading="lazy">
+        </div>
+        <div class="svc-body">
+          <div class="svc-icon">🏃</div>
+          <div class="svc-name">Physiotherapy</div>
+          <div class="svc-desc">Rehabilitation services, musculoskeletal therapy, post-stroke recovery, and mobility improvement.</div>
+          <div class="svc-price">Sessions available</div>
+          <a href="#booking" class="svc-link">Book now →</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─── TECHNOLOGY / DIAGNOSTICS ─── -->
+<section class="tech section" id="diagnostics">
+  <div class="container tech-inner">
+    <div class="tech-grid">
+      <div class="tech-text fade-up">
+        <span class="label-pill">Diagnostic Excellence</span>
+        <h2 class="display-lg" style="margin-bottom:20px;">Advanced <span style="color:var(--teal-400)">Diagnostic Technology</span></h2>
+        <p>We invest in cutting-edge diagnostic equipment so our specialists can make precise, fast diagnoses — giving you answers and a treatment path without delay.</p>
+        <div class="tech-list">
+          <div class="tech-item">
+            <div class="tech-icon">⚡</div>
+            <div class="tech-item-text"><h4>EEG (Electroencephalography)</h4><p>Brain activity monitoring for epilepsy, sleep disorders, and neurological assessment.</p></div>
+          </div>
+          <div class="tech-item">
+            <div class="tech-icon">💓</div>
+            <div class="tech-item-text"><h4>ECG & Echocardiography</h4><p>Comprehensive heart function testing and cardiac risk evaluation.</p></div>
+          </div>
+          <div class="tech-item">
+            <div class="tech-icon">🩺</div>
+            <div class="tech-item-text"><h4>Ultrasound Imaging</h4><p>High-resolution ultrasound for abdominal, pelvic, and musculoskeletal diagnostics.</p></div>
+          </div>
+          <div class="tech-item">
+            <div class="tech-icon">🔬</div>
+            <div class="tech-item-text"><h4>Full Laboratory Services</h4><p>Complete blood count, thyroid, lipid, liver, kidney panels and more, with fast turnaround.</p></div>
+          </div>
+        </div>
+      </div>
+      <div class="tech-img-side fade-up delay-2">
+        <img src="https://images.unsplash.com/photo-1551190822-a9333d879b1f?w=700&auto=format&fit=crop&q=85" alt="Advanced diagnostic equipment at Aadhya Center">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─── TEAM ─── -->
+<section class="team section" id="team">
+  <div class="container">
+    <div class="fade-up" style="text-align:center">
+      <span class="label-pill">Our Specialists</span>
+      <h2 class="display-lg" style="margin-bottom:14px;">Meet Our <span class="text-gradient">Expert Consultants</span></h2>
+      <p class="body-lg" style="max-width:560px;margin:0 auto;">Our team of experienced consultants brings years of specialized training to deliver expert, compassionate care.</p>
+    </div>
+    <div class="team-grid">
+      <div class="doctor-card fade-up delay-1">
+        <div class="doc-img">
+          <img src="https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?w=400&auto=format&fit=crop&q=80&crop=faces" alt="Consultant Neurologist">
+        </div>
+        <div class="doc-info">
+          <div class="doc-name">Consultant Neurologist</div>
+          <div class="doc-title">Neurology Department</div>
+          <div class="doc-qual">MD Neurology · Specialist in epilepsy, stroke & movement disorders</div>
+          <div class="doc-tags"><span class="tag">Epilepsy</span><span class="tag">Stroke</span><span class="tag">Neuropathy</span></div>
+        </div>
+      </div>
+      <div class="doctor-card fade-up delay-2">
+        <div class="doc-img">
+          <img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?w=400&auto=format&fit=crop&q=80&crop=faces" alt="Consultant Cardiologist">
+        </div>
+        <div class="doc-info">
+          <div class="doc-name">Consultant Cardiologist</div>
+          <div class="doc-title">Cardiology Department</div>
+          <div class="doc-qual">MD Cardiology · Expert in ECG, echo & cardiac risk assessment</div>
+          <div class="doc-tags"><span class="tag">ECG</span><span class="tag">Hypertension</span><span class="tag">Heart Disease</span></div>
+        </div>
+      </div>
+      <div class="doctor-card fade-up delay-3">
+        <div class="doc-img">
+          <img src="https://images.unsplash.com/photo-1594824476967-48c8b964273f?w=400&auto=format&fit=crop&q=80&crop=faces" alt="Consultant Gynecologist">
+        </div>
+        <div class="doc-info">
+          <div class="doc-name">Consultant Gynecologist</div>
+          <div class="doc-title">Women's Health Department</div>
+          <div class="doc-qual">MS Gynecology · Specialist in women's health & reproductive care</div>
+          <div class="doc-tags"><span class="tag">Antenatal</span><span class="tag">PCOS</span><span class="tag">Women's Health</span></div>
+        </div>
+      </div>
+      <div class="doctor-card fade-up delay-4">
+        <div class="doc-img">
+          <img src="https://images.unsplash.com/photo-1582750433449-648ed127bb54?w=400&auto=format&fit=crop&q=80&crop=faces" alt="Consultant Endocrinologist">
+        </div>
+        <div class="doc-info">
+          <div class="doc-name">Consultant Endocrinologist</div>
+          <div class="doc-title">Endocrinology & Diabetes</div>
+          <div class="doc-qual">MD Medicine · Specialist in diabetes & thyroid disorders</div>
+          <div class="doc-tags"><span class="tag">Diabetes</span><span class="tag">Thyroid</span><span class="tag">Hormones</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─── EXPERIENCE STRIP ─── -->
+<section class="experience">
+  <div class="container">
+    <div class="exp-grid">
+      <div class="exp-img-wrap fade-up">
+        <img src="https://images.unsplash.com/photo-1504813184591-01572f98c85f?w=700&auto=format&fit=crop&q=85" alt="Aadhya center team">
+      </div>
+      <div class="exp-content fade-up delay-2">
+        <span class="label-pill" style="color:#fff;background:rgba(255,255,255,.15);border-color:rgba(255,255,255,.25)">Why Choose Aadhya</span>
+        <h2 class="display-lg">Trusted by Thousands of <em>Patients in Lalitpur</em></h2>
+        <p>At Aadhya, we believe every patient deserves timely access to specialist care. Our center was built to remove barriers — bringing top consultants, diagnostics, and compassionate support together in one accessible location in Gwarko.</p>
+        <div class="exp-stats">
+          <div class="exp-stat-box">
+            <div class="exp-stat-num">5,000+</div>
+            <div class="exp-stat-label">Patients Served</div>
+          </div>
+          <div class="exp-stat-box">
+            <div class="exp-stat-num">8+</div>
+            <div class="exp-stat-label">Medical Specialties</div>
+          </div>
+          <div class="exp-stat-box">
+            <div class="exp-stat-num">10+</div>
+            <div class="exp-stat-label">Specialist Consultants</div>
+          </div>
+          <div class="exp-stat-box">
+            <div class="exp-stat-num">1</div>
+            <div class="exp-stat-label">Convenient Location</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─── BOOKING ─── -->
+<section class="booking section" id="booking">
+  <div class="container">
+    <div class="fade-up" style="text-align:center;margin-bottom:44px">
+      <span class="label-pill">Book Appointment</span>
+      <h2 class="display-lg" style="margin-bottom:14px;">Schedule Your <span class="text-gradient">Consultation</span></h2>
+      <p class="body-lg" style="max-width:520px;margin:0 auto;">Quick, easy appointment booking with our specialist consultants.</p>
+    </div>
+    <div class="booking-wrap fade-up delay-1">
+      <div class="booking-header">
+        <h2>Book a Specialist Appointment</h2>
+        <p>Choose your specialty, pick a time, and our team will confirm your booking.</p>
+        <div class="booking-tabs">
+          <button class="btab active" onclick="nextStep(1)">1. Specialty</button>
+          <button class="btab" onclick="nextStep(2)">2. Date &amp; Time</button>
+          <button class="btab" onclick="nextStep(3)">3. Your Details</button>
+          <button class="btab" onclick="nextStep(4)">4. Confirmation</button>
+        </div>
+      </div>
+      <div class="booking-body">
+        <!-- STEP 1 -->
+        <div class="bsection active" id="step-1">
+          <p class="body-md" style="margin-bottom:16px;font-weight:600;color:var(--slate-700)">Select a Specialty</p>
+          <div class="ssi-grid">
+            <label class="ssi" onclick="selectSvc(this)"><input type="radio" name="svc" value="Neurology"><div class="ssi-ic">🧠</div><div class="ssi-nm">Neurology</div></label>
+            <label class="ssi" onclick="selectSvc(this)"><input type="radio" name="svc" value="Cardiology"><div class="ssi-ic">❤️</div><div class="ssi-nm">Cardiology</div></label>
+            <label class="ssi" onclick="selectSvc(this)"><input type="radio" name="svc" value="Hepatology"><div class="ssi-ic">🫀</div><div class="ssi-nm">Hepatology</div></label>
+            <label class="ssi" onclick="selectSvc(this)"><input type="radio" name="svc" value="Endocrinology & Diabetes"><div class="ssi-ic">🩸</div><div class="ssi-nm">Endocrinology</div></label>
+            <label class="ssi" onclick="selectSvc(this)"><input type="radio" name="svc" value="Psychiatry"><div class="ssi-ic">🧩</div><div class="ssi-nm">Psychiatry</div></label>
+            <label class="ssi" onclick="selectSvc(this)"><input type="radio" name="svc" value="Gynecology"><div class="ssi-ic">👩‍⚕️</div><div class="ssi-nm">Gynecology</div></label>
+            <label class="ssi" onclick="selectSvc(this)"><input type="radio" name="svc" value="Dentistry"><div class="ssi-ic">🦷</div><div class="ssi-nm">Dentistry</div></label>
+            <label class="ssi" onclick="selectSvc(this)"><input type="radio" name="svc" value="Diagnostic Tests"><div class="ssi-ic">🔬</div><div class="ssi-nm">Diagnostics</div></label>
+            <label class="ssi" onclick="selectSvc(this)"><input type="radio" name="svc" value="Physiotherapy"><div class="ssi-ic">🏃</div><div class="ssi-nm">Physiotherapy</div></label>
+          </div>
+          <div class="booking-nav">
+            <span class="step-ind">Step 1 of 3</span>
+            <button class="btn btn-primary" onclick="nextStep(2)">Next: Choose Date →</button>
+          </div>
+        </div>
+        <!-- STEP 2 -->
+        <div class="bsection" id="step-2">
+          <p class="body-md" style="margin-bottom:10px;font-weight:600;color:var(--slate-700)">Select Date</p>
+          <div class="date-grid" id="dateGrid"></div>
+          <p class="body-md" style="margin:18px 0 10px;font-weight:600;color:var(--slate-700)">Select Time</p>
+          <div class="time-grid">
+            <button class="time-btn" onclick="selTime(this)">9:00 AM</button>
+            <button class="time-btn" onclick="selTime(this)">10:00 AM</button>
+            <button class="time-btn unavailable">11:00 AM</button>
+            <button class="time-btn" onclick="selTime(this)">12:00 PM</button>
+            <button class="time-btn" onclick="selTime(this)">1:00 PM</button>
+            <button class="time-btn unavailable">2:00 PM</button>
+            <button class="time-btn" onclick="selTime(this)">3:00 PM</button>
+            <button class="time-btn" onclick="selTime(this)">4:00 PM</button>
+            <button class="time-btn" onclick="selTime(this)">5:00 PM</button>
+            <button class="time-btn unavailable">6:00 PM</button>
+            <button class="time-btn" onclick="selTime(this)">6:30 PM</button>
+            <button class="time-btn" onclick="selTime(this)">7:00 PM</button>
+          </div>
+          <div class="booking-nav">
+            <button class="btn btn-outline" onclick="nextStep(1)">← Back</button>
+            <span class="step-ind">Step 2 of 3</span>
+            <button class="btn btn-primary" onclick="nextStep(3)">Next: Your Details →</button>
+          </div>
+        </div>
+        <!-- STEP 3 -->
+        <div class="bsection" id="step-3">
+          <div class="form-grid">
+            <div class="form-group">
+              <label class="form-label">First Name<span>*</span></label>
+              <input class="form-input" id="firstName" type="text" placeholder="Ram">
+            </div>
+            <div class="form-group">
+              <label class="form-label">Last Name<span>*</span></label>
+              <input class="form-input" id="lastName" type="text" placeholder="Sharma">
+            </div>
+            <div class="form-group">
+              <label class="form-label">Phone Number<span>*</span></label>
+              <input class="form-input" id="phone" type="tel" placeholder="+977 98X-XXX-XXXX">
+            </div>
+            <div class="form-group">
+              <label class="form-label">Email Address<span>*</span></label>
+              <input class="form-input" id="email" type="email" placeholder="you@email.com">
+            </div>
+            <div class="form-group full">
+              <label class="form-label">Symptoms / Concern</label>
+              <textarea class="form-textarea" id="concern" placeholder="Briefly describe your symptoms or reason for visit..."></textarea>
+            </div>
+            <div class="form-group full">
+              <label style="display:flex;align-items:flex-start;gap:10px;cursor:pointer">
+                <input type="checkbox" id="consent" style="margin-top:3px;flex-shrink:0;accent-color:var(--sky-500)">
+                <span style="font-size:.82rem;color:var(--slate-500)">I consent to Aadhya Neuro and Multispecialty Center using my information to process this appointment booking.</span>
+              </label>
+            </div>
+          </div>
+          <div class="booking-nav">
+            <button class="btn btn-outline" onclick="nextStep(2)">← Back</button>
+            <span class="step-ind">Step 3 of 3</span>
+            <button class="btn btn-primary" onclick="submitBooking()">Confirm Booking ✓</button>
+          </div>
+        </div>
+        <!-- STEP 4 CONFIRMATION -->
+        <div class="bsection" id="step-4">
+          <div class="conf-box">
+            <div class="conf-icon">🎉</div>
+            <h3 style="font-family:var(--font-display);font-size:1.5rem;font-weight:700;color:var(--slate-900);margin-bottom:8px">Appointment Requested!</h3>
+            <p style="font-size:.88rem;color:var(--slate-500)">Our team will call you to confirm your appointment shortly.</p>
+          </div>
+          <div class="conf-rows">
+            <div class="conf-row"><span class="conf-k">Specialty</span><span class="conf-v" id="conf-service">—</span></div>
+            <div class="conf-row"><span class="conf-k">Date</span><span class="conf-v" id="conf-date">—</span></div>
+            <div class="conf-row"><span class="conf-k">Time</span><span class="conf-v" id="conf-time">—</span></div>
+            <div class="conf-row"><span class="conf-k">Name</span><span class="conf-v" id="conf-name">—</span></div>
+            <div class="conf-row"><span class="conf-k">Email</span><span class="conf-v" id="conf-email">—</span></div>
+          </div>
+          <div style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap">
+            <button class="btn btn-outline" onclick="resetBooking()">Book Another →</button>
+            <a href="tel:+9779767304975" class="btn btn-primary">📞 Call Us to Confirm</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─── TESTIMONIALS ─── -->
+<section class="testimonials section" id="testimonials">
+  <div class="container">
+    <div class="fade-up" style="text-align:center">
+      <span class="label-pill">Patient Reviews</span>
+      <h2 class="display-lg" style="margin-bottom:14px;">What Our <span class="text-gradient">Patients Say</span></h2>
+      <p class="body-lg" style="max-width:520px;margin:0 auto;">Real experiences from patients who trusted us with their health.</p>
+    </div>
+    <div class="testi-grid">
+      <div class="testi-card fade-up delay-1">
+        <div class="verified">✓ Verified Patient</div>
+        <div class="testi-quote">"</div>
+        <p class="testi-text">The neurologist was incredibly thorough. After years of struggling with unexplained headaches, I finally got a clear diagnosis and treatment plan. The staff are warm and professional.</p>
+        <div class="testi-author">
+          <div class="testi-avatar">👤</div>
+          <div>
+            <div class="testi-stars">★★★★★</div>
+            <div class="testi-name">Sita Thapa</div>
+            <div class="testi-role">Neurology Patient, Lalitpur</div>
+          </div>
+        </div>
+      </div>
+      <div class="testi-card fade-up delay-2">
+        <div class="verified">✓ Verified Patient</div>
+        <div class="testi-quote">"</div>
+        <p class="testi-text">I came for a cardiac check-up and was impressed by the ECG facilities and the cardiologist's expertise. Everything was done same-day and I left with a complete report. Highly recommend.</p>
+        <div class="testi-author">
+          <div class="testi-avatar">👤</div>
+          <div>
+            <div class="testi-stars">★★★★★</div>
+            <div class="testi-name">Ramesh Karki</div>
+            <div class="testi-role">Cardiology Patient, Bhaktapur</div>
+          </div>
+        </div>
+      </div>
+      <div class="testi-card fade-up delay-3">
+        <div class="verified">✓ Verified Patient</div>
+        <div class="testi-quote">"</div>
+        <p class="testi-text">As someone managing diabetes, having an endocrinologist and full lab on site is invaluable. I don't need to run around the city. Aadhya center handles everything in one place. Excellent service.</p>
+        <div class="testi-author">
+          <div class="testi-avatar">👤</div>
+          <div>
+            <div class="testi-stars">★★★★★</div>
+            <div class="testi-name">Puja Maharjan</div>
+            <div class="testi-role">Endocrinology Patient, Gwarko</div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="rating-summary fade-up">
+      <div class="rating-strip">
+        <div class="rs-item"><div class="rs-num">4.8★</div><div class="rs-label">Average Rating</div></div>
+        <div class="rs-item"><div class="rs-num">500+</div><div class="rs-label">Reviews</div></div>
+        <div class="rs-item"><div class="rs-num">5,000+</div><div class="rs-label">Patients Treated</div></div>
+        <div class="rs-item"><div class="rs-num">98%</div><div class="rs-label">Would Recommend</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─── FAQ ─── -->
+<section class="faq section" id="faq">
+  <div class="container">
+    <div class="fade-up" style="text-align:center">
+      <span class="label-pill">FAQs</span>
+      <h2 class="display-lg" style="margin-bottom:14px;">Frequently Asked <span class="text-gradient">Questions</span></h2>
+      <p class="body-lg" style="max-width:500px;margin:0 auto;">Common questions about our services, appointments, and specialists.</p>
+    </div>
+    <div class="faq-list fade-up delay-1">
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFAQ(this)">Do I need a referral to see a specialist at Aadhya? <span class="faq-ic">+</span></button>
+        <div class="faq-a"><p>No referral is needed. You can directly book an appointment with any of our specialists — neurologist, cardiologist, gynecologist, or any other consultant — by calling us or using our online booking form.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFAQ(this)">Can I get diagnostic tests done on the same day as my consultation? <span class="faq-ic">+</span></button>
+        <div class="faq-a"><p>Yes! Aadhya offers integrated diagnostics on-site. In most cases, your doctor can order tests that are completed the same day, including blood work, ECG, ultrasound, and more, so you can get results quickly.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFAQ(this)">What are your consultation hours? <span class="faq-ic">+</span></button>
+        <div class="faq-a"><p>Our center is open Sunday to Friday. Morning consultations typically run from 9 AM to 1 PM and evening consultations from 4 PM to 7 PM. Some specialists may have specific days, so please call ahead to confirm availability.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFAQ(this)">Where exactly is Aadhya Neuro and Multispecialty Center located? <span class="faq-ic">+</span></button>
+        <div class="faq-a"><p>We are located in Gwarko, Lalitpur, Nepal. We are easily accessible from Kathmandu and surrounding areas. You can call us at +977 976-730-4975 for exact directions or find us on the map below.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFAQ(this)">Is there a psychiatry service available at your center? <span class="faq-ic">+</span></button>
+        <div class="faq-a"><p>Yes, we have a consultant psychiatrist available for mental health assessments and treatment. This covers depression, anxiety, mood disorders, psychosis, and more. Confidential appointments can be booked directly.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFAQ(this)">Do you hire healthcare staff? <span class="faq-ic">+</span></button>
+        <div class="faq-a"><p>Yes, we periodically recruit qualified healthcare professionals including clinic supervisors, physiotherapists, HA/CMA/ANM graduates, and specialists. Interested candidates should send their CV to anmc2073@gmail.com.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─── EMERGENCY CTA ─── -->
+<section class="emergency section-sm">
+  <div class="container">
+    <div class="emer-inner fade-up">
+      <h2>Need Urgent Medical Attention?</h2>
+      <p>For urgent consultations or neurological emergencies, contact us immediately. Our team is available to guide you to the right specialist without delay.</p>
+      <div class="emer-actions">
+        <a href="tel:+9779767304975" class="btn-emer">📞 Call +977 976-730-4975</a>
+        <a href="https://wa.me/9779767304975" target="_blank" rel="noopener" class="btn-emer btn-emer-ghost">💬 WhatsApp Us</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─── CONTACT ─── -->
+<section class="contact section" id="contact">
+  <div class="container">
+    <div class="fade-up" style="text-align:center;margin-bottom:52px">
+      <span class="label-pill">Contact Us</span>
+      <h2 class="display-lg" style="margin-bottom:14px;">Find Us in <span class="text-gradient">Gwarko, Lalitpur</span></h2>
+      <p class="body-lg" style="max-width:500px;margin:0 auto;">Visit us, call us, or send a message — our team is here to help.</p>
+    </div>
+    <div class="contact-grid">
+      <div class="fade-up">
+        <div class="map-wrap">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3533.18!2d85.327!3d27.674!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zR3dhcmtvLCBMYWxpdHB1cg!5e0!3m2!1sen!2snp!4v1234567890"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            title="Aadhya Neuro and Multispecialty Center Location">
+          </iframe>
+        </div>
+        <div style="margin-top:14px;text-align:center">
+          <a href="https://maps.google.com/?q=Gwarko,Lalitpur,Nepal" target="_blank" rel="noopener" class="btn btn-outline btn-sm">📍 Open in Google Maps</a>
+        </div>
+      </div>
+      <div class="fade-up delay-2">
+        <div class="contact-details" style="margin-bottom:32px">
+          <div class="ci">
+            <div class="ci-icon">📍</div>
+            <div class="ci-text">
+              <h4>Address</h4>
+              <p>Gwarko, Lalitpur, Nepal<br>Near Gwarko Chowk</p>
+            </div>
+          </div>
+          <div class="ci">
+            <div class="ci-icon">📞</div>
+            <div class="ci-text">
+              <h4>Phone</h4>
+              <a href="tel:+9779767304975">+977 976-730-4975</a>
+            </div>
+          </div>
+          <div class="ci">
+            <div class="ci-icon">✉️</div>
+            <div class="ci-text">
+              <h4>Email</h4>
+              <a href="mailto:anmc2073@gmail.com">anmc2073@gmail.com</a>
+            </div>
+          </div>
+          <div class="ci">
+            <div class="ci-icon">🕐</div>
+            <div class="ci-text">
+              <h4>Working Hours</h4>
+              <p>Sun–Fri: 9AM–1PM &amp; 4PM–7PM<br>Saturday: Closed</p>
+            </div>
+          </div>
+          <div class="ci">
+            <div class="ci-icon">📘</div>
+            <div class="ci-text">
+              <h4>Facebook</h4>
+              <a href="https://www.facebook.com/aadhyadiagnostic/" target="_blank" rel="noopener">facebook.com/aadhyadiagnostic</a>
+            </div>
+          </div>
+        </div>
+        <div class="contact-form-wrap">
+          <h3>Send Us a Message</h3>
+          <form onsubmit="submitContact(event)">
+            <div class="form-grid" style="margin-bottom:14px">
+              <div class="form-group">
+                <label class="form-label">Your Name</label>
+                <input class="form-input" type="text" placeholder="Full name" required>
+              </div>
+              <div class="form-group">
+                <label class="form-label">Phone / Email</label>
+                <input class="form-input" type="text" placeholder="Contact info" required>
+              </div>
+              <div class="form-group full">
+                <label class="form-label">Message</label>
+                <textarea class="form-textarea" placeholder="How can we help you?" required></textarea>
+              </div>
+            </div>
+            <button type="submit" class="btn btn-primary btn-block">Send Message 📩</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─── FOOTER ─── -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand-wrap">
+        <div class="footer-logo">
+          <div class="footer-logo-mark">🧠</div>
+          <div class="footer-logo-text">Aadhya<span> Neuro</span></div>
+        </div>
+        <p class="footer-desc">Aadhya Neuro and Multispecialty Center — bringing expert neurological, cardiac, metabolic, and women's health specialists together in Gwarko, Lalitpur.</p>
+        <div class="footer-social">
+          <a href="https://www.facebook.com/aadhyadiagnostic/" target="_blank" rel="noopener" class="soc-btn fb" aria-label="Facebook">f</a>
+          <a href="https://wa.me/9779767304975" target="_blank" rel="noopener" class="soc-btn ig" aria-label="WhatsApp">💬</a>
+        </div>
+        <div style="display:flex;gap:7px;flex-wrap:wrap;margin-top:10px">
+          <span style="background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.1);border-radius:6px;padding:3px 9px;font-size:.7rem;color:var(--slate-400)">🧠 Neurology Experts</span>
+          <span style="background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.1);border-radius:6px;padding:3px 9px;font-size:.7rem;color:var(--slate-400)">🔬 Advanced Diagnostics</span>
+        </div>
+      </div>
+      <div>
+        <h4 class="footer-h">Quick Links</h4>
+        <ul class="footer-links">
+          <li><a href="#about" class="footer-link">About Our Center</a></li>
+          <li><a href="#services" class="footer-link">Our Specialties</a></li>
+          <li><a href="#team" class="footer-link">Our Doctors</a></li>
+          <li><a href="#testimonials" class="footer-link">Patient Reviews</a></li>
+          <li><a href="#faq" class="footer-link">FAQs</a></li>
+          <li><a href="#contact" class="footer-link">Contact Us</a></li>
+          <li><a href="#booking" class="footer-link" style="color:var(--sky-400)">📅 Book Appointment</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="footer-h">Specialties</h4>
+        <ul class="footer-links">
+          <li><a href="#services" class="footer-link">Neurology</a></li>
+          <li><a href="#services" class="footer-link">Cardiology</a></li>
+          <li><a href="#services" class="footer-link">Hepatology</a></li>
+          <li><a href="#services" class="footer-link">Endocrinology</a></li>
+          <li><a href="#services" class="footer-link">Psychiatry</a></li>
+          <li><a href="#services" class="footer-link">Gynecology</a></li>
+          <li><a href="#services" class="footer-link">Dentistry</a></li>
+          <li><a href="#diagnostics" class="footer-link">Diagnostic Tests</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="footer-h">Opening Hours</h4>
+        <div class="hours-list">
+          <div class="hr-row today"><span class="hr-day">Friday (Today)</span><span class="hr-time">9AM–1PM, 4–7PM</span></div>
+          <div class="hr-row"><span class="hr-day">Sunday–Thursday</span><span class="hr-time">9AM–1PM, 4–7PM</span></div>
+          <div class="hr-row"><span class="hr-day">Saturday</span><span class="hr-time">Closed</span></div>
+        </div>
+        <div class="footer-emer">
+          <div class="footer-emer-label">📞 Appointments &amp; Enquiries</div>
+          <a href="tel:+9779767304975">+977 976-730-4975</a>
+          <small>anmc2073@gmail.com</small>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p class="footer-copy">© 2025 Aadhya Neuro and Multispecialty Center. All rights reserved. | Gwarko, Lalitpur, Nepal</p>
+      <div class="footer-legal">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Service</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- ─── FLOATING BUTTONS ─── -->
+<div class="floating-actions" aria-label="Quick contact">
+  <a href="https://wa.me/9779767304975" class="fab fab-wa" target="_blank" rel="noopener" aria-label="WhatsApp">💬</a>
+  <a href="tel:+9779767304975" class="fab fab-ph" aria-label="Call center">📞</a>
+</div>
+
+<script>
+// NAV SCROLL
+const nav=document.getElementById('navbar');
+window.addEventListener('scroll',()=>nav.classList.toggle('scrolled',window.scrollY>40),{passive:true});
+
+// HAMBURGER
+const ham=document.getElementById('hamburger'),mob=document.getElementById('mobileMenu');
+ham.addEventListener('click',()=>{const o=mob.classList.toggle('open');ham.classList.toggle('open',o);ham.setAttribute('aria-expanded',o)});
+mob.querySelectorAll('a').forEach(l=>l.addEventListener('click',()=>{mob.classList.remove('open');ham.classList.remove('open')}));
+
+// SCROLL ANIMATIONS
+const obs=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting)e.target.classList.add('visible')}),{threshold:.1});
+document.querySelectorAll('.fade-up').forEach(el=>obs.observe(el));
+
+// FAQ
+function toggleFAQ(btn){const item=btn.closest('.faq-item'),o=item.classList.contains('open');document.querySelectorAll('.faq-item.open').forEach(i=>i.classList.remove('open'));if(!o)item.classList.add('open')}
+
+// DATE GRID
+(function(){const g=document.getElementById('dateGrid'),days=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'],today=new Date();
+for(let i=0;i<14;i++){const d=new Date(today);d.setDate(today.getDate()+i);
+const b=document.createElement('button');b.className='date-btn';
+if(d.getDay()===6){b.classList.add('disabled');b.disabled=true}
+b.innerHTML=`<div class="date-day">${days[d.getDay()]}</div><div class="date-num">${d.getDate()}</div>`;
+b.onclick=function(){selDate(this)};g.appendChild(b)}})();
+
+// BOOKING STATE
+let BD={service:'',date:'',time:'',firstName:'',lastName:'',email:''};
+
+function selectSvc(lbl){document.querySelectorAll('.ssi').forEach(i=>i.classList.remove('selected'));lbl.classList.add('selected');BD.service=lbl.querySelector('input').value}
+function selDate(btn){document.querySelectorAll('.date-btn').forEach(b=>b.classList.remove('selected'));btn.classList.add('selected');BD.date=btn.querySelector('.date-num').textContent+' (selected)';document.querySelectorAll('.time-btn:not(.unavailable)').forEach(b=>b.classList.remove('selected'));BD.time=''}
+function selTime(btn){document.querySelectorAll('.time-btn').forEach(b=>b.classList.remove('selected'));btn.classList.add('selected');BD.time=btn.textContent.trim()}
+
+function nextStep(step){
+  if(step===2&&!BD.service){alert('Please select a specialty to continue.');return}
+  if(step===3&&(!BD.date||!BD.time)){alert('Please select a date and time slot.');return}
+  document.querySelectorAll('.bsection').forEach(s=>s.classList.remove('active'));
+  document.getElementById('step-'+step).classList.add('active');
+  document.querySelectorAll('.btab').forEach((t,i)=>t.classList.toggle('active',i+1===step));
+}
+
+function submitBooking(){
+  const fn=document.getElementById('firstName').value.trim(),ln=document.getElementById('lastName').value.trim(),em=document.getElementById('email').value.trim(),ph=document.getElementById('phone').value.trim(),con=document.getElementById('consent').checked;
+  if(!fn||!ln||!em||!ph){alert('Please fill in all required fields.');return}
+  if(!con){alert('Please provide your consent to continue.');return}
+  BD.firstName=fn;BD.lastName=ln;BD.email=em;
+  document.getElementById('conf-service').textContent=BD.service||'General Consultation';
+  document.getElementById('conf-date').textContent=BD.date||'To be confirmed';
+  document.getElementById('conf-time').textContent=BD.time||'To be confirmed';
+  document.getElementById('conf-name').textContent=fn+' '+ln;
+  document.getElementById('conf-email').textContent=em;
+  nextStep(4);
+}
+
+function resetBooking(){BD={service:'',date:'',time:'',firstName:'',lastName:'',email:''};document.querySelectorAll('.ssi').forEach(i=>i.classList.remove('selected'));document.querySelectorAll('.date-btn').forEach(b=>b.classList.remove('selected'));document.querySelectorAll('.time-btn').forEach(b=>b.classList.remove('selected'));document.getElementById('concern').value='';['firstName','lastName','email','phone'].forEach(id=>document.getElementById(id).value='');document.getElementById('consent').checked=false;nextStep(1)}
+
+// CONTACT FORM
+function submitContact(e){e.preventDefault();const btn=e.target.querySelector('button[type=submit]');btn.textContent='✓ Message Sent!';btn.style.background='linear-gradient(135deg,#22c55e,#16a34a)';setTimeout(()=>{btn.textContent='Send Message 📩';btn.style.background='';e.target.reset()},4000)}
+
+// SMOOTH SCROLL
+document.querySelectorAll('a[href^="#"]').forEach(a=>a.addEventListener('click',e=>{const t=document.querySelector(a.getAttribute('href'));if(t){e.preventDefault();t.scrollIntoView({behavior:'smooth',block:'start'})}}));
+</script>
+</body>
+</html>
